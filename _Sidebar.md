@@ -1,3 +1,7 @@
-* Sidebar test
-* foo
-* Bar
+* [[Home]]
+* [[Using Pyela Net]]
+* [[Pyela Events]]
+* Development notes
+ * [[Pyela Chat TODO]]
+ * [[Chat proxy notes]]
+ * [[Wishlist]]
