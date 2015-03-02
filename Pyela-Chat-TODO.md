@@ -57,3 +57,10 @@ To ensure that there aren't multiple persons working on the same TODO-item, plea
   * Feature to remember username/password
   * Display emotes as text, e.g. `*`Placid waves`*`
   * Load the ingame tab maps for the minimap
+
+## List of configuration options
+  * Auto-AFK time
+  * AFK-autoreply and message
+  * Sound on new message
+  * Logging (and where to store logs?)
+  * Default server and port
