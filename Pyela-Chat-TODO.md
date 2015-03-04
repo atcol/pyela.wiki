@@ -22,7 +22,7 @@ To ensure that there aren't multiple persons working on the same TODO-item, plea
 
 ## 0.6 release
   * ~~Split chat/gui/chat.py into more files, similar to bots/~~
-  * Proper coloured text handling
+  * ~~Proper coloured text handling~~
     * This requires some more parsing of input text, but should be relatively easy to do
   * ~~'//' handling to reply to the last person who messaged you~~
   * ~~Ingame clock~~
