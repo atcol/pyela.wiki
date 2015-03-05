@@ -3,7 +3,7 @@
 To ensure that there aren't multiple persons working on the same TODO-item, please create an issue for the item with yourself as the owner and add a reference next to the item in the list below (or ask someone do it for you if you don't have the necessary permissions).
 ## 0.5 release
   * ~~Put bot-related code into src/bots and remove from pyela core~~
-  * Graphical cleanup, see issue #9
+  * ~~Graphical cleanup, see issue #9~~
     * ~~Examples: The chat area needs borders and the send button looks horrible~~
   * ~~ctrl+q to quit? Done!~~
   * ~~Enter to log in in the login window, currently you have to press the button with the mouse to log in~~
@@ -18,7 +18,7 @@ To ensure that there aren't multiple persons working on the same TODO-item, plea
   * ~~Create a popup dialog when wrong login credentials are entered instead of displaying the error message in the chat window in the background~~
   * ~~Convert special characters in the input text to EL's own character map before sending it to the server~~
     * Done, but requires some testing
-  * Add support for CHAT_POPUP and CHAT_MODPM messages.
+  * ~~Add support for CHAT_POPUP and CHAT_MODPM messages.~~
 
 ## 0.6 release
   * ~~Split chat/gui/chat.py into more files, similar to bots/~~
